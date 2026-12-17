@@ -1,34 +1,31 @@
-# Hey there, I'm Stefano!
+### Hey, I'm Stefano 👋
 
-I’m a developer focused on building **platform infrastructure**, **cloud automation**, and **tools for game teams**.  
-I currently work as a **Platform Infrastructure Engineer** at **Raw Power Labs**, helping keep production systems reliable, scalable, and cost-efficient.  
-My background is in **Machine Learning / AI**, and I still enjoy experimenting with AI systems—especially where they intersect with games and developer tooling.  
-I like turning messy problems into clean systems: from pipelines and observability to internal platforms that make teams faster.
+Platform Infrastructure Engineer based in Denmark. I build cloud infrastructure, automation, and internal tooling.
 
----
-## What I work with
+My background is in **Machine Learning / AI**, and outside of work I focus on practical, bare-metal engineering: Linux tuning, self-hosted platforms, local AI inference, and documenting real-world hardware quirks on **mini PCs and compact servers**.
 
-- **Cloud & Platform Engineering** (AWS, infrastructure automation, internal platforms)
-- **DevOps / CI/CD** (pipelines, release workflows, developer experience)
-- **Observability & Reliability** (monitoring, logging, incident readiness)
-- **Cost Optimization & Governance** (finops, configuration hygiene, access patterns)
-- **AI systems for tooling** (practical experiments, not hype)
-
----
-### Projects
-
-- [minimuuu.it](https://minimuuu.it)
+I like turning messy setups into clean, reproducible systems—from multi-cloud pipelines to power-efficient homelab nodes.
 
 ---
 
-### Contact
+### What I work with
+* **Cloud & Platform Engineering:** AWS, Azure, Google Cloud Platform (GCP), Terraform, Kubernetes, internal platforms
+* **DevOps & CI/CD:** release workflows, GitOps, developer experience
+* **Observability & FinOps:** monitoring, logging, cost optimization, reliability
+* **Edge, Homelab & AI:** Linux kernel/driver tuning, Proxmox/K3s, local LLMs, hardware benchmarking
 
-- Email: [s.perdicchia@icloud.com](mailto:s.perdicchia@icloud.com)  
-- LinkedIn: https://www.linkedin.com/in/stefano-perdicchia/
+### Current Focus
+* Building **reproducible field notes, Linux fixes, and deployment guides** for mini PCs and homelab hardware
+* Experimenting with **local AI tooling**, edge-to-cloud patterns, and small-footprint clusters
+* Platform tooling & automation for small teams
 
----
-###  Fun facts
+### Selected Projects
+* [devops-lab-gitops](https://github.com/TortelloSte/devops-lab-gitops) — Production-style Platform Engineering lab
+* [CICD-itchio-deploy](https://github.com/TortelloSte/CICD-itchio-deploy) — CI/CD workflows for Unity and Godot projects
+* [Terraform-aws-custom-cluster](https://github.com/TortelloSte/Terraform-aws-custom-cluster) — Custom Terraform cluster setup
+* [vpn-rust-aws-project](https://github.com/TortelloSte/vpn-rust-aws-project) — VPN built with Rust on AWS
+* [minimuuu.it](https://minimuuu.it)
 
-- Currently exploring: platform tooling for small teams, AI in games, infra automation
-- I enjoy the intersection of creativity + systems (tools, pipelines, performance)
-- I probably have more dev tools installed than games
+### Contact & Hardware Review Inquiries
+* **Email:** stefano.alberti.perdicchia@outlook.com
+* **LinkedIn:** [linkedin.com/in/stefano-perdicchia](https://www.linkedin.com/in/stefano-perdicchia/)
